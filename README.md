@@ -93,15 +93,28 @@ Full list on my [portfolio](https://aondonamoses.github.io).
 
 ---
 
-## 📊 GitHub Stats
+## 📊 GitHub Stats & Activity
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=AondonaMoses&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true" height="165" />
-  <img src="https://streak-stats.demolab.com/?user=AondonaMoses&theme=tokyonight" height="165" />
+  <img src="metrics.svg" alt="GitHub stats and top languages" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AondonaMoses&layout=compact&theme=tokyonight" />
+  <img src="https://streak-stats.demolab.com/?user=AondonaMoses&theme=tokyonight&hide_border=true" alt="GitHub streak" />
+</p>
+
+### Contribution Calendar
+
+<p align="center">
+  <img src="metrics.calendar.svg" alt="Contribution calendar" />
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AondonaMoses/AondonaMoses/output/contribution-grid-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/AondonaMoses/AondonaMoses/output/contribution-grid.svg" />
+    <img alt="Contribution grid" src="https://raw.githubusercontent.com/AondonaMoses/AondonaMoses/output/contribution-grid.svg" />
+  </picture>
 </p>
 
 ---
